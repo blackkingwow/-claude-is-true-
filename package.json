@@ -1,0 +1,20 @@
+{
+  "name": "claude-code-verify-skill",
+  "version": "1.0.0",
+  "description": "事实核查 skill — 多轮搜索交叉验证，基于信源质量打分",
+  "type": "module",
+  "scripts": {
+    "build-kb": "npx tsx scripts/build-kb.ts",
+    "verify": "npx tsx src/verify.ts"
+  },
+  "dependencies": {
+    "@langchain/anthropic": "^1.0.0",
+    "@langchain/core": "^1.0.0",
+    "zod": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

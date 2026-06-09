@@ -1,0 +1,11 @@
+{
+  "knowledgeBase": {
+    "mdPath": "./knowledge/sources.md",
+    "jsonPath": "./knowledge/sources.json"
+  },
+  "verification": {
+    "searchRounds": 2,
+    "maxSourcesPerClaim": 8,
+    "contextWindowTurns": 20
+  }
+}

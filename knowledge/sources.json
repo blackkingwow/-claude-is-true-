@@ -1,0 +1,431 @@
+{
+  "entries": [
+    {
+      "pattern": "stats.gov.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "国家统计局"
+    },
+    {
+      "pattern": "*.gov.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "中国政府网站"
+    },
+    {
+      "pattern": "*.edu.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "中国教育机构"
+    },
+    {
+      "pattern": "cas.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "中国科学院"
+    },
+    {
+      "pattern": "*.ac.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "中国科研机构"
+    },
+    {
+      "pattern": "nstl.gov.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "国家科技图书文献中心"
+    },
+    {
+      "pattern": "people.com.cn",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "人民网"
+    },
+    {
+      "pattern": "xinhuanet.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "新华网"
+    },
+    {
+      "pattern": "cctv.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "央视网"
+    },
+    {
+      "pattern": "cnki.net",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "中国知网"
+    },
+    {
+      "pattern": "worldbank.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "世界银行"
+    },
+    {
+      "pattern": "*.worldbank.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "世界银行下属站点"
+    },
+    {
+      "pattern": "imf.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "国际货币基金组织"
+    },
+    {
+      "pattern": "*.imf.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "国际货币基金组织下属站点"
+    },
+    {
+      "pattern": "un.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "联合国"
+    },
+    {
+      "pattern": "*.un.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "联合国下属机构"
+    },
+    {
+      "pattern": "oecd.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "经合组织"
+    },
+    {
+      "pattern": "*.oecd.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "经合组织下属站点"
+    },
+    {
+      "pattern": "wto.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "世界贸易组织"
+    },
+    {
+      "pattern": "bis.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "国际清算银行"
+    },
+    {
+      "pattern": "*.go.jp",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "日本政府机构"
+    },
+    {
+      "pattern": "*.gov",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "美国政府机构 (.gov)"
+    },
+    {
+      "pattern": "*.gov.uk",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "英国政府机构"
+    },
+    {
+      "pattern": "*.europa.eu",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "欧盟机构"
+    },
+    {
+      "pattern": "*.ecb.europa.eu",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "欧洲央行"
+    },
+    {
+      "pattern": "fred.stlouisfed.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "美联储FRED经济数据库"
+    },
+    {
+      "pattern": "*.stlouisfed.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "美联储分支数据库"
+    },
+    {
+      "pattern": "bea.gov",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "美国经济分析局"
+    },
+    {
+      "pattern": "bls.gov",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "美国劳工统计局"
+    },
+    {
+      "pattern": "census.gov",
+      "level": "trusted",
+      "score": 95,
+      "category": "政府",
+      "note": "美国人口普查局"
+    },
+    {
+      "pattern": "nber.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "美国国家经济研究局"
+    },
+    {
+      "pattern": "*.cambridge.org",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "剑桥大学出版社"
+    },
+    {
+      "pattern": "*.mit.edu",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "麻省理工学院"
+    },
+    {
+      "pattern": "*.stanford.edu",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "斯坦福大学"
+    },
+    {
+      "pattern": "*.harvard.edu",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "哈佛大学"
+    },
+    {
+      "pattern": "*.edu",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "教育机构 (.edu)"
+    },
+    {
+      "pattern": "rieti.go.jp",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "日本经济产业研究所"
+    },
+    {
+      "pattern": "boj.or.jp",
+      "level": "trusted",
+      "score": 95,
+      "category": "学术",
+      "note": "日本银行（央行）"
+    },
+    {
+      "pattern": "bbc.co.uk",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "BBC英国广播公司"
+    },
+    {
+      "pattern": "bbc.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "BBC国际版"
+    },
+    {
+      "pattern": "reuters.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "路透社"
+    },
+    {
+      "pattern": "apnews.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "美联社"
+    },
+    {
+      "pattern": "economist.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "经济学人"
+    },
+    {
+      "pattern": "ft.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "金融时报"
+    },
+    {
+      "pattern": "nytimes.com",
+      "level": "trusted",
+      "score": 95,
+      "category": "新闻",
+      "note": "纽约时报"
+    },
+    {
+      "pattern": "tradingeconomics.com",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "经济数据聚合网站，引用二手数据"
+    },
+    {
+      "pattern": "ceicdata.com",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "经济数据库"
+    },
+    {
+      "pattern": "ceicdata.com.cn",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "CEIC中国站"
+    },
+    {
+      "pattern": "indexmundi.com",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "数据聚合网站，引用世界银行等"
+    },
+    {
+      "pattern": "statista.com",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "商业统计平台，部分内容需订阅"
+    },
+    {
+      "pattern": "macrotrends.net",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "宏观经济数据聚合网站"
+    },
+    {
+      "pattern": "kylc.com",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": "宏观经济数据聚合网站"
+    },
+    {
+      "pattern": "zh.wikipedia.org",
+      "level": "caution",
+      "score": 50,
+      "category": "新闻",
+      "note": "维基百科：可参考但需交叉验证"
+    },
+    {
+      "pattern": "baike.baidu.com",
+      "level": "caution",
+      "score": 50,
+      "category": "新闻",
+      "note": "百度百科：可参考但需交叉验证"
+    },
+    {
+      "pattern": "zhihu.com",
+      "level": "caution",
+      "score": 50,
+      "category": "社交媒体",
+      "note": "知乎：用户生成内容，需验证"
+    },
+    {
+      "pattern": "weixin.qq.com",
+      "level": "caution",
+      "score": 50,
+      "category": "社交媒体",
+      "note": "微信公众号：自媒体，需核实"
+    },
+    {
+      "pattern": "weibo.com",
+      "level": "untrusted",
+      "score": 10,
+      "category": "社交媒体",
+      "note": "微博：未经核实的信息较多"
+    },
+    {
+      "pattern": "douyin.com",
+      "level": "untrusted",
+      "score": 10,
+      "category": "社交媒体",
+      "note": "抖音：用户生成内容"
+    },
+    {
+      "pattern": "*.org",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": ".org 域名：非营利组织，需评估"
+    },
+    {
+      "pattern": "*.com",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": ".com 域名：商业网站，需评估"
+    },
+    {
+      "pattern": "*.net",
+      "level": "caution",
+      "score": 50,
+      "category": "其他",
+      "note": ".net 域名：需评估"
+    }
+  ]
+}
